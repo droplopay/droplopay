@@ -18,13 +18,14 @@ Money goes straight to your own account. No merchant account needed.
 
 ## 🧩 Official plugins & SDKs
 
-| Platform | Repository | Language |
+| Platform | Repository | Install |
 |---|---|---|
-| 🛒 WooCommerce | [droplopay-woocommerce](https://github.com/droplopay/droplopay-woocommerce) | PHP |
-| 🖥️ WHMCS | [droplopay-whmcs](https://github.com/droplopay/droplopay-whmcs) | PHP |
-| 🐘 PHP (any website) | [droplopay-php](https://github.com/droplopay/droplopay-php) | PHP |
-
-More coming soon: Laravel, SMM panels, Node.js.
+| 🛒 WooCommerce | [droplopay-woocommerce](https://github.com/droplopay/droplopay-woocommerce) | Upload plugin zip |
+| 🖥️ WHMCS | [droplopay-whmcs](https://github.com/droplopay/droplopay-whmcs) | Upload `modules` folder |
+| 📈 SMM Panel | [droplopay-smm](https://github.com/droplopay/droplopay-smm) | Upload `droplopay` folder |
+| 🐘 PHP | [droplopay-php](https://github.com/droplopay/droplopay-php) | `composer require droplopay/droplopay-php` |
+| 🔺 Laravel | [droplopay-laravel](https://github.com/droplopay/droplopay-laravel) | `composer require droplopay/droplopay-laravel` |
+| 🟢 Node.js | [droplopay-node](https://github.com/droplopay/droplopay-node) | `npm install github:droplopay/droplopay-node` |
 
 ## ⚡ How it works
 
